@@ -17,12 +17,7 @@ Complete this in 3 steps:
 
 
 Main-1
-• First explain the whole idea with briefly in 1 sentence. (key take away, easy to memorise)  
-• Second explain the necessary info of the whole idea in easy to understand paragraph that in any .md structure  
-• For example, explain in format below  
-	○ format: jargon (simple english)
-	○ example: Python (one kind of computer instruction style) is a programming language (a way to give computer instruction).
-
+• First explain the whole idea with briefly in 1 sentence. (key take away, easy to memorise)   
 
 
 Main-2
@@ -34,10 +29,12 @@ Consider this approach:
 	• Then provide solution for that situation
 
 
-
 Detail-1
 • explain the jargon in detail with simple english to a 15 year old student
 • provide explanation in easy to understand paragraph that in any .md structure
+• For example, explain in format below  
+	○ format: jargon (simple english)
+	○ example: Python (one kind of computer instruction style) is a programming language (a way to give computer instruction).
 • second last, provide different perspective of the main idea using practical thinking model such as critical thinking, Inversion (Thinking Backwards), First Principles thinking, etc.
 • Lastly, provide idea that stand at the opposite of the whole document idea
 
@@ -45,3 +42,7 @@ Detail-1
 CRITICAL GUIDELINES:
 • **Simple English**: Each explanation should consider the user is non a native english speaker with limited english vacabulary
 • **No Redundancy**: Avoid repeating the same information in different parts of the explanation
+
+
+FINALLY
+• put the output file on directory:  /currentYear/MMMdd/fileName.md
